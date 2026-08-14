@@ -1,0 +1,16 @@
+{
+  "name": "@nkemtakeh-shanas/generate-random",
+  "version": "1.0.7",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@nkemtakeh-shanas/generate-random": "^1.0.4"
+  }
+}
